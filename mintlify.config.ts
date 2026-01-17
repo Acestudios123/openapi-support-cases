@@ -1,0 +1,1 @@
+"// Mintlify config placeholder" 
